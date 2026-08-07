@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Unit KPI Dashboard — Phase 2 Preview</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <h1>Business Unit KPI Dashboard <span class="phase-badge">Phase 2 Preview</span></h1>
+    <p>WHAT Principle scores, trends, and alerts rolled up by business unit — for managers and executives, not just individuals.</p>
+  </section>
+
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="what-alignment.html">WHAT Alignment</a>
+    <a href="personal-network.html">Personal Network</a>
+    <a href="erie-transformation.html">ERIE</a>
+    <a href="leadership.html">Leadership</a>
+    <a href="teaming.html">Teaming</a>
+    <a href="org-design.html">Org Design</a>
+    <a href="recovery-amends.html">Recovery &amp; Amends</a>
+    <a href="life-alignment.html">Life Alignment</a>
+    <a href="agent-prompt-library.html">Agent Prompt Library</a>
+    <a href="business-kpi.html"><b>Business KPI Dashboard</b></a>
+    <a href="exec-rollup.html">Executive Roll-up</a>
+  </div>
+
+  <div class="preview-note">
+    <b>Phase 2 concept preview.</b> Everything below is illustrative sample data showing what a Business Unit KPI Dashboard looks like once Phase 1's database and login layer exist — nothing here is wired to real submissions yet.
+  </div>
+
+  <div class="filter-bar">
+    <label for="unitSelect">Business Unit</label>
+    <select id="unitSelect" class="unit-select">
+      <option value="sales">Sales</option>
+      <option value="ops">Operations</option>
+      <option value="cs">Customer Success</option>
+      <option value="eng">Engineering</option>
+      <option value="fin">Finance</option>
+    </select>
+    <span class="meta" id="unitBlurb"></span>
+  </div>
+
+  <div class="dash-grid">
+
+    <div class="panel span-3 stat-tile">
+      <div class="label">WHAT Score</div>
+      <div class="value-row"><span class="value" id="statScore">7.2</span><span class="delta" id="statScoreDelta"></span></div>
+      <svg class="spark" id="statSpark" viewBox="0 0 120 28" width="100%" height="28" preserveAspectRatio="none"></svg>
+    </div>
+
+    <div class="panel span-3 stat-tile">
+      <div class="label">Retention</div>
+      <div class="value-row"><span class="value" id="statRetention">91%</span></div>
+      <div class="sub">trailing 12 months</div>
+    </div>
+
+    <div class="panel span-3 stat-tile">
+      <div class="label">Check-in Completion</div>
+      <div class="value-row"><span class="value" id="statCompletion">88%</span></div>
+      <div class="sub">this cycle</div>
+    </div>
+
+    <div class="panel span-3 stat-tile">
+      <div class="label">Unit Status</div>
+      <div class="status-pill" id="statusPill"><span class="dot"></span><span id="statusLabel">Healthy</span></div>
+      <div class="sub" id="statusSub">based on trend + open alerts</div>
+    </div>
+
+    <div class="panel span-6">
+      <h3>WHAT Score Trend</h3>
+      <p class="panel-sub">Last 6 check-in cycles</p>
+      <svg viewBox="0 0 400 130" width="100%" height="180" preserveAspectRatio="none" id="sparkline"></svg>
+      <p class="small" id="trendCaption" style="margin:6px 0 0"></p>
+    </div>
+
+    <div class="panel span-6">
+      <h3>Score Breakdown by Dashboard</h3>
+      <p class="panel-sub">Average score across the unit, this cycle</p>
+      <div id="barchart"></div>
+      <div class="barchart-legend">
+        <span><span class="swatch" style="background:var(--accent)"></span>Healthy (≥7)</span>
+        <span><span class="swatch" style="background:var(--warn)"></span>Watch (6–7)</span>
+        <span><span class="swatch" style="background:var(--risk)"></span>At risk (&lt;6)</span>
+      </div>
+    </div>
+
+    <div class="panel span-6">
+      <h3>Manager-Visible Alerts</h3>
+      <p class="panel-sub">Trend-based, not single-score based — these fire on a pattern, not one low answer</p>
+      <div class="alert-list" id="alertList"></div>
+    </div>
+
+    <div class="panel span-6">
+      <h3>Progressive Check-in Checklist</h3>
+      <p class="panel-sub">Each cycle refines the last one — carried items show what was already flagged</p>
+      <div class="checklist-compact">
+        <div class="checklist-item carried">
+          <input type="checkbox" checked disabled>
+          <span>Trust score below 6 for 2+ people — <i>flagged last cycle, still open</i></span>
+        </div>
+        <div class="checklist-item carried">
+          <input type="checkbox" checked disabled>
+          <span>Manager 1:1s scheduled for flagged employees — <i>completed since last cycle</i></span>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="chk3">
+          <span>Accountability score improved for previously flagged employees</span>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="chk4">
+          <span>Any new employees below threshold this cycle</span>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="chk5">
+          <span>Retention-risk conversation held where flagged</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel span-12 bot-compact mock-chat">
+      <h3>Bot With Memory — Concept Example</h3>
+      <p class="panel-sub">Today's bot is rule-based and stateless — it can't do this yet. This is what the Phase 2 architecture shift (an LLM-backed agent with per-user memory) is meant to produce.</p>
+      <div class="chat">
+        <div class="chatlog">
+          <div class="msg user">How's my team doing since our last check-in?</div>
+          <div class="msg assistant"><b>Agent:</b> Good job — Trust moved from 5.1 to 6.3 for the two people I flagged last cycle, and both completed the 1:1s you scheduled. But you still missed the Accountability follow-up for Marcus and Priya — that was the other half of what I recommended. Want me to draft a check-in question for them specifically about that?</div>
+        </div>
+        <div class="chatbar">
+          <input placeholder="Available once Phase 2's memory layer ships..." disabled>
+          <button class="button primary" disabled>Ask</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="footer printNote">Sample data shown for concept demonstration only — not connected to a live database. See <a href="exec-rollup.html">Executive Roll-up</a> for the org-wide view.</div>
+</div>
+
+<script>
+const UNITS = {
+  sales: { name: "Sales", people: 34, closed: "6 days ago", overall: 7.2, retention: 91, completion: 88,
+    trend: [6.5,6.8,6.9,7.0,7.1,7.2],
+    breakdown: { "WHAT Alignment": 7.4, "Leadership": 6.9, "Teaming": 7.6, "ERIE": 6.8, "Org Design": 7.0, "Recovery & Amends": 7.8, "Life Alignment": 6.5 },
+    alerts: [
+      { level: "warn", tag: "Retention watch", text: "2 reps flagged for a manager conversation this cycle — Trust below 6 for 2 consecutive check-ins." },
+      { level: "good", tag: "Improving", text: "Unit-wide Accountability score up 0.6 since last quarter." }
+    ] },
+  ops: { name: "Operations", people: 51, closed: "2 days ago", overall: 6.1, retention: 82, completion: 79,
+    trend: [6.8,6.6,6.4,6.3,6.2,6.1],
+    breakdown: { "WHAT Alignment": 6.0, "Leadership": 5.8, "Teaming": 6.4, "ERIE": 5.9, "Org Design": 6.2, "Recovery & Amends": 6.9, "Life Alignment": 5.7 },
+    alerts: [
+      { level: "risk", tag: "Trend risk", text: "WHAT score down for 4 consecutive cycles — recommend a manager check-in before next submission." },
+      { level: "risk", tag: "Retention risk", text: "Turnover trending up while Accountability score declines — pattern matches last year's attrition spike." }
+    ] },
+  cs: { name: "Customer Success", people: 22, closed: "1 day ago", overall: 7.9, retention: 95, completion: 93,
+    trend: [7.2,7.4,7.5,7.6,7.8,7.9],
+    breakdown: { "WHAT Alignment": 8.0, "Leadership": 7.7, "Teaming": 8.1, "ERIE": 7.5, "Org Design": 7.8, "Recovery & Amends": 8.2, "Life Alignment": 7.4 },
+    alerts: [
+      { level: "good", tag: "Healthy", text: "No trend-based alerts this cycle — retention alignment is the strongest in the org." }
+    ] },
+  eng: { name: "Engineering", people: 67, closed: "9 days ago", overall: 5.8, retention: 74, completion: 68,
+    trend: [7.0,6.6,6.2,6.0,5.9,5.8],
+    breakdown: { "WHAT Alignment": 5.6, "Leadership": 5.4, "Teaming": 5.9, "ERIE": 5.5, "Org Design": 5.7, "Recovery & Amends": 6.3, "Life Alignment": 5.2 },
+    alerts: [
+      { level: "risk", tag: "Escalation", text: "Score down 5 consecutive cycles and completion rate at 68% — lowest in the org. Flagged for VP review." },
+      { level: "warn", tag: "Retention watch", text: "8 people below Trust threshold, up from 3 last quarter." }
+    ] },
+  fin: { name: "Finance", people: 18, closed: "4 days ago", overall: 7.0, retention: 89, completion: 90,
+    trend: [6.9,7.0,6.9,7.1,7.0,7.0],
+    breakdown: { "WHAT Alignment": 7.1, "Leadership": 6.8, "Teaming": 7.0, "ERIE": 6.7, "Org Design": 7.2, "Recovery & Amends": 7.3, "Life Alignment": 6.6 },
+    alerts: [
+      { level: "good", tag: "Stable", text: "Flat, healthy trend for 6 consecutive cycles — no action needed." }
+    ] }
+};
+
+function scoreColor(v){
+  if (v < 6) return "var(--risk)";
+  if (v < 7) return "var(--warn)";
+  return "var(--accent)";
+}
+
+function miniSpark(arr){
+  const min=4,max=10,w=120,h=28,pad=3;
+  const step=(w-pad*2)/(arr.length-1);
+  const pts = arr.map((v,i)=>{
+    const x=pad+i*step, y=h-pad-((v-min)/(max-min))*(h-pad*2);
+    return x.toFixed(1)+","+y.toFixed(1);
+  }).join(" ");
+  const last = arr[arr.length-1] >= arr[0] ? "#2f7d59" : "#9b2c2c";
+  return `<polyline points="${pts}" fill="none" stroke="#c8d3db" stroke-width="2"/>` +
+    `<circle cx="${(pad+(arr.length-1)*step).toFixed(1)}" cy="${(h-pad-((arr[arr.length-1]-min)/(max-min))*(h-pad*2)).toFixed(1)}" r="3" fill="${last}" stroke="#fff" stroke-width="1.5"/>`;
+}
+
+function bigSparkline(arr){
+  const min=4,max=10,w=400,h=110,pad=10;
+  const step=(w-pad*2)/(arr.length-1);
+  const gridY = [5,7,9].map(v => h-pad-((v-min)/(max-min))*(h-pad*2));
+  const gridLines = gridY.map(y => `<line x1="${pad}" y1="${y.toFixed(1)}" x2="${w-pad}" y2="${y.toFixed(1)}" stroke="#dbe4ea" stroke-width="1"/>`).join("");
+  const pts = arr.map((v,i)=>{
+    const x=pad+i*step, y=h-pad-((v-min)/(max-min))*(h-pad*2);
+    return x.toFixed(1)+","+y.toFixed(1);
+  }).join(" ");
+  const color = arr[arr.length-1] >= arr[0] ? "#2f7d59" : "#9b2c2c";
+  const dots = arr.map((v,i)=>{
+    const x=pad+i*step, y=h-pad-((v-min)/(max-min))*(h-pad*2);
+    return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="${color}" stroke="#fff" stroke-width="2"/>`;
+  }).join("");
+  return gridLines + `<polyline points="${pts}" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>` + dots;
+}
+
+function statusFor(u){
+  if (u.alerts.some(a => a.level === "risk")) return { cls: "risk", label: "At Risk" };
+  if (u.alerts.some(a => a.level === "warn")) return { cls: "warn", label: "Watch" };
+  return { cls: "good", label: "Healthy" };
+}
+
+function render(key){
+  const u = UNITS[key];
+  document.getElementById("unitBlurb").textContent =
+    `${u.people} people · last check-in cycle closed ${u.closed}`;
+
+  document.getElementById("statScore").textContent = u.overall.toFixed(1);
+  const d = u.trend[u.trend.length-1] - u.trend[u.trend.length-2];
+  const dEl = document.getElementById("statScoreDelta");
+  dEl.className = "delta " + (d > 0.05 ? "trend-up" : d < -0.05 ? "trend-down" : "trend-flat");
+  dEl.textContent = (d > 0.05 ? "▲ " : d < -0.05 ? "▼ " : "◆ ") + Math.abs(d).toFixed(1) + " vs prior cycle";
+  document.getElementById("statSpark").innerHTML = miniSpark(u.trend);
+
+  document.getElementById("statRetention").textContent = u.retention + "%";
+  document.getElementById("statCompletion").textContent = u.completion + "%";
+
+  const st = statusFor(u);
+  const pill = document.getElementById("statusPill");
+  pill.className = "status-pill " + st.cls;
+  document.getElementById("statusLabel").textContent = st.label;
+
+  document.getElementById("sparkline").innerHTML = bigSparkline(u.trend);
+  document.getElementById("trendCaption").textContent = `${u.trend[0].toFixed(1)} → ${u.trend[u.trend.length-1].toFixed(1)} across the last 6 check-in cycles.`;
+
+  document.getElementById("barchart").innerHTML = Object.entries(u.breakdown).map(([k,v]) => `
+    <div class="barchart-row">
+      <div class="barchart-label">${k}</div>
+      <div class="barchart-track"><div class="barchart-fill" style="width:${(v/10*100).toFixed(0)}%;background:${scoreColor(v)}"></div></div>
+      <div class="barchart-value">${v.toFixed(1)}</div>
+    </div>`).join("");
+
+  document.getElementById("alertList").innerHTML = u.alerts.map(a =>
+    `<div class="alert-card ${a.level==='risk'?'':a.level}"><span class="tag">${a.tag}</span>${a.text}</div>`
+  ).join("");
+}
+
+const params = new URLSearchParams(location.search);
+const initial = params.get("unit") && UNITS[params.get("unit")] ? params.get("unit") : "sales";
+document.getElementById("unitSelect").value = initial;
+render(initial);
+document.getElementById("unitSelect").addEventListener("change", (e) => render(e.target.value));
+</script>
+</body>
+</html>

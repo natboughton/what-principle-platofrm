@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team Performance Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <h1>Team Performance Dashboard</h1>
+    <p>The WHAT Principle: Willingness · Humility · Accountability · Trust</p>
+  </section>
+
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="what-alignment.html">WHAT Alignment</a>
+    <a href="personal-network.html">Personal Network</a>
+    <a href="erie-transformation.html">ERIE</a>
+    <a href="leadership.html">Leadership</a>
+    <a href="teaming.html">Teaming</a>
+    <a href="org-design.html">Org Design</a>
+    <a href="recovery-amends.html">Recovery &amp; Amends</a>
+    <a href="life-alignment.html">Life Alignment</a>
+    <a href="agent-prompt-library.html">Agent Prompt Library</a>
+    <a href="business-kpi.html">Business KPI Dashboard</a>
+    <a href="exec-rollup.html">Executive Roll-up</a>
+  </div>
+
+  <div class="grid">
+
+    <div class="card full">
+      <span class="chapter-tag">Chapter 8 · Teaming — The Art of Leading Together</span>
+      <h2>The 9 Building Blocks of a Dynamic-Performing Team</h2>
+      <p class="small">Score where the team stands today on each block, not where you want it to be. Most teams don't fail in an explosion of conflict — they decay quietly through the erosion of trust and clarity.</p>
+      <p class="book-quote">Work groups are the preponderance of what organizations call teams. True Dynamic Performing Teams are rare — they follow deliberate practices, block by block, where structure meets soul.</p>
+    </div>
+
+    <div class="card">
+      <label for="purpose">1. Shared Purpose</label>
+      <p class="prompt-hint">Do people know why the work matters, beyond the task list?</p>
+      <p class="book-quote">"The Fire That Unites" — when a team shares a purpose, they stop asking "what's in it for me" and start asking "what can we build together."</p>
+      <div class="scale" data-target="purpose"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="purposev">5</b>/10</div>
+      <input type="hidden" id="purpose" value="5" data-score="1">
+
+      <label for="safety">2. Psychological Safety</label>
+      <p class="prompt-hint">Can people speak, question, and fail without fear of retaliation?</p>
+      <p class="book-quote">"The Courage to Speak" — trade "why did you do that" for "what framework did we use," shifting the team from defense to discovery.</p>
+      <div class="scale" data-target="safety"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="safetyv">5</b>/10</div>
+      <input type="hidden" id="safety" value="5" data-score="1">
+
+      <label for="roles">3. Role Clarity</label>
+      <p class="prompt-hint">Does everyone know their part, and where their authority begins and ends?</p>
+      <p class="book-quote">Role clarity works like a symphony — each person's part distinct, so energy flows where it's needed instead of being lost to second-guessing and stepped-on toes.</p>
+      <div class="scale" data-target="roles"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="rolesv">5</b>/10</div>
+      <input type="hidden" id="roles" value="5" data-score="1">
+
+      <label for="feedbackCulture">4. Feedback Culture</label>
+      <p class="prompt-hint">Is honest feedback exchanged in real time, or saved for reviews?</p>
+      <p class="book-quote">A healthy feedback culture is a rhythm, not a rare event — exchanged in the spirit of progress, so course-correction happens early instead of building up.</p>
+      <div class="scale" data-target="feedbackCulture"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="feedbackCulturev">5</b>/10</div>
+      <input type="hidden" id="feedbackCulture" value="5" data-score="1">
+    </div>
+
+    <div class="card">
+      <label for="empowerment">5. Empowerment</label>
+      <p class="prompt-hint">Do people own outcomes, or wait to be told what to do?</p>
+      <p class="book-quote">Empowerment is something you awaken, not something you give — when people feel real ownership, they stop showing up to work and start showing up to make a difference.</p>
+      <div class="scale" data-target="empowerment"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="empowermentv">5</b>/10</div>
+      <input type="hidden" id="empowerment" value="5" data-score="1">
+
+      <label for="diversity">6. Diversity of Strengths</label>
+      <p class="prompt-hint">Is difference sought out and used, or smoothed over for comfort?</p>
+      <p class="book-quote">Innovation isn't born from agreement — it's born from the friction between unique perspectives, met with humility and curiosity.</p>
+      <div class="scale" data-target="diversity"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="diversityv">5</b>/10</div>
+      <input type="hidden" id="diversity" value="5" data-score="1">
+
+      <label for="accountability">7. Accountability Systems</label>
+      <p class="prompt-hint">Is what gets measured actually what the team says it values?</p>
+      <p class="book-quote">Team accountability is alignment, not surveillance — sustained by integrity more than dashboards.</p>
+      <div class="scale" data-target="accountability"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="accountabilityv">5</b>/10</div>
+      <input type="hidden" id="accountability" value="5" data-score="1">
+
+      <label for="learning">8. Learning &amp; Renewal</label>
+      <p class="prompt-hint">Does the team pause to reflect, or just keep moving?</p>
+      <p class="book-quote">Momentum without reflection is burnout in disguise — the strongest teams are wise enough to stop, reflect, and rise stronger.</p>
+      <div class="scale" data-target="learning"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="learningv">5</b>/10</div>
+      <input type="hidden" id="learning" value="5" data-score="1">
+
+      <label for="funConnection">9. Fun &amp; Connection</label>
+      <p class="prompt-hint">Do people laugh together, or just work alongside each other?</p>
+      <p class="book-quote">Joy is the most underutilized leadership strategy on the planet — free, renewable, and wildly effective. Teams that laugh together heal faster, connect deeper, and endure longer.</p>
+      <div class="scale" data-target="funConnection"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="funConnectionv">5</b>/10</div>
+      <input type="hidden" id="funConnection" value="5" data-score="1">
+    </div>
+
+    <div class="card full">
+      <div class="resultBox">
+        <div class="score"><span id="overall">5.0</span><span class="scoreMax"> /10</span></div>
+        <b id="level">Needs thoughtful attention</b>
+        <p class="small">Whichever block scored lowest is usually the one worth prioritizing first.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Team Development Planner</h2>
+      <label for="missing">What conversation is missing?</label>
+      <textarea id="missing" placeholder="The conversation everyone's thinking but no one's started."></textarea>
+      <label for="commitment">What commitment would create alignment?</label>
+      <textarea id="commitment" placeholder="What would each person need to agree to, specifically?"></textarea>
+      <label for="next">One next team action</label>
+      <textarea id="next" placeholder="What is the one specific action you'll take, and by when?"></textarea>
+      <label for="purposeStatement">What's this team's shared purpose, in one sentence?</label>
+      <textarea id="purposeStatement" placeholder="If you can't say it in one sentence, that's the finding."></textarea>
+      <label for="feedbackGap">Who on this team isn't getting clear, honest feedback right now?</label>
+      <textarea id="feedbackGap" placeholder="Who's flying blind about how they're actually doing?"></textarea>
+      <label for="excusePattern">What's the most common excuse for missed commitments on this team?</label>
+      <textarea id="excusePattern" placeholder="What gets said instead of 'I didn't get to it'?"></textarea>
+      <label for="priorityBlock">Which of the 9 building blocks needs the most attention right now, and why?</label>
+      <textarea id="priorityBlock" placeholder="Usually the one you scored lowest, and usually the one you've been avoiding."></textarea>
+    </div>
+
+    <div class="card">
+      <h2>A Team, Not a Work Group</h2>
+      <p class="prompt-hint">Every team begins with promise and energy. Subtle forces — ego, fear, confusion, fatigue — creep in over time. Great teaming requires vigilance: a willingness to look at how you're working together, not just what you're producing.</p>
+      <label for="erosion">Where is trust or clarity quietly eroding on this team right now — before it becomes an explosion?</label>
+      <textarea id="erosion" placeholder="Name the quiet decay before it becomes a loud problem."></textarea>
+    </div>
+
+    <div class="card full">
+      <span class="chapter-tag">Phase 2 Preview <span class="phase-badge" style="margin-left:8px">Concept</span></span>
+      <h2>What This Adds With Memory &amp; Trending</h2>
+      <p class="prompt-hint">Illustrative sample data — shows what this dashboard looks like once Phase 1's database exists and Phase 2 gives the bot memory. Nothing below is wired to a real submission history yet.</p>
+      <div class="two-col">
+        <div>
+          <h3 style="margin:0 0 4px">Score Trend — Last 6 Check-ins</h3>
+          <svg viewBox="0 0 320 100" width="100%" height="150" preserveAspectRatio="none" id="p2Spark"></svg>
+          <p class="small" id="p2Caption"></p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 4px">Progressive Check-in Checklist</h3>
+          <div class="checklist-compact">
+            <div class="checklist-item carried"><input type="checkbox" checked disabled><span>Lowest block (Psychological Safety) — <i>flagged last cycle, still open</i></span></div>
+            <div class="checklist-item carried"><input type="checkbox" checked disabled><span>Missing conversation named last cycle — <i>held since then</i></span></div>
+            <div class="checklist-item"><input type="checkbox"><span>Feedback gap addressed for the person named</span></div>
+            <div class="checklist-item"><input type="checkbox"><span>New erosion signal surfaced this cycle</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="mock-chat" style="margin-top:16px">
+        <h3 style="margin:0 0 6px">Bot With Memory — Concept Example</h3>
+        <div class="chat">
+          <div class="chatlog">
+            <div class="msg user">Is the team actually improving?</div>
+            <div class="msg assistant"><b>Agent:</b> Good job — you had the conversation about the missing purpose statement, and Shared Purpose moved from 5.2 to 6.4. But Psychological Safety, the block you flagged as lowest, hasn't moved. What's still keeping people quiet?</div>
+          </div>
+          <div class="chatbar"><input placeholder="Available once Phase 2's memory layer ships..." disabled><button class="button primary" disabled>Ask</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card full bot">
+      <h2>Teaming Agent</h2>
+      <div class="chat">
+        <div class="chatlog" id="chatlog"></div>
+        <div class="chips" id="botchips"></div>
+        <div class="chatbar">
+          <input id="botinput" placeholder="Ask why the team is stuck or what conversation is needed...">
+          <button class="button primary" id="sendbot">Ask</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="footer">The WHAT Principle | Tools Platform starter suite. Content expanded from Chapter 8, "Teaming — The Art of Leading Together." Use as a conversation starter, not a final judgment.</div>
+</div>
+<script src="what-agent.js"></script>
+<script>window.addEventListener('DOMContentLoaded',()=>initAgent('Teaming',()=>({scores:{purpose:num('purpose'),safety:num('safety'),roles:num('roles'),feedbackCulture:num('feedbackCulture'),empowerment:num('empowerment'),diversity:num('diversity'),accountability:num('accountability'),learning:num('learning'),funConnection:num('funConnection')}, signal:'Dynamic-performing teams are built block by block — the lowest-scoring building block above is usually the highest-leverage place to focus next.', reflection: val('missing')||val('priorityBlock')||'What is the most important conversation this team has not had yet?', step: val('next')||val('commitment')})));</script>
+<script>
+(function(){
+  var trend=[5.5,5.7,5.9,6.1,6.2,6.4];
+  var min=4,max=10,w=320,h=100,pad=10;
+  var step=(w-pad*2)/(trend.length-1);
+  var gridY=[5,7,9].map(function(v){return h-pad-((v-min)/(max-min))*(h-pad*2);});
+  var gridLines=gridY.map(function(y){return '<line x1="'+pad+'" y1="'+y.toFixed(1)+'" x2="'+(w-pad)+'" y2="'+y.toFixed(1)+'" stroke="#dbe4ea" stroke-width="1"/>';}).join('');
+  var pts=trend.map(function(v,i){var x=pad+i*step,y=h-pad-((v-min)/(max-min))*(h-pad*2);return x.toFixed(1)+','+y.toFixed(1);}).join(' ');
+  var color = trend[trend.length-1] >= trend[0] ? '#2f7d59' : '#9b2c2c';
+  var dots=trend.map(function(v,i){var x=pad+i*step,y=h-pad-((v-min)/(max-min))*(h-pad*2);return '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="4" fill="'+color+'" stroke="#fff" stroke-width="2"/>';}).join('');
+  document.getElementById('p2Spark').innerHTML = gridLines + '<polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' + dots;
+  document.getElementById('p2Caption').textContent = trend[0].toFixed(1)+' → '+trend[trend.length-1].toFixed(1)+' across the last 6 check-in cycles.';
+})();
+</script>
+</body>
+</html>

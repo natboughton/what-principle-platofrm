@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Executive Org Roll-up — Phase 2 Preview</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <h1>Executive Org Roll-up <span class="phase-badge">Phase 2 Preview</span></h1>
+    <p>One org-wide view of the WHAT Principle across every business unit, with permissioned drill-down for C-suite and VP+.</p>
+  </section>
+
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="what-alignment.html">WHAT Alignment</a>
+    <a href="personal-network.html">Personal Network</a>
+    <a href="erie-transformation.html">ERIE</a>
+    <a href="leadership.html">Leadership</a>
+    <a href="teaming.html">Teaming</a>
+    <a href="org-design.html">Org Design</a>
+    <a href="recovery-amends.html">Recovery &amp; Amends</a>
+    <a href="life-alignment.html">Life Alignment</a>
+    <a href="agent-prompt-library.html">Agent Prompt Library</a>
+    <a href="business-kpi.html">Business KPI Dashboard</a>
+    <a href="exec-rollup.html"><b>Executive Roll-up</b></a>
+  </div>
+
+  <div class="preview-note">
+    <b>Phase 2 concept preview.</b> Illustrative sample data showing what an executive roll-up looks like once business units are submitting real, database-backed check-ins. Click any unit to drill into its own KPI dashboard.
+  </div>
+
+  <div class="filter-bar">
+    <span class="permission-pill">Visible to: C-Suite, VP+</span>
+    <span class="meta">Acme Industries · 192 people across 5 business units · 84% check-in completion this cycle</span>
+  </div>
+
+  <div class="dash-grid">
+
+    <div class="panel span-3 stat-tile">
+      <div class="label">Org WHAT Score</div>
+      <div class="value-row"><span class="value">6.8</span><span class="delta trend-down">▼ 0.3</span></div>
+      <div class="sub">vs. last quarter</div>
+    </div>
+
+    <div class="panel span-3 stat-tile">
+      <div class="label">Org Retention</div>
+      <div class="value-row"><span class="value">86%</span></div>
+      <div class="sub">trailing 12 months</div>
+    </div>
+
+    <div class="panel span-3 stat-tile">
+      <div class="label">Score ↔ Retention</div>
+      <div class="value-row"><span class="value">0.81</span></div>
+      <div class="sub">correlation across units</div>
+    </div>
+
+    <div class="panel span-3 stat-tile">
+      <div class="label">Open Alerts</div>
+      <div class="value-row"><span class="value" style="color:var(--risk)">5</span></div>
+      <div class="sub">across 2 at-risk units</div>
+    </div>
+
+    <div class="panel span-6">
+      <h3>Org Trend</h3>
+      <p class="panel-sub">Last 6 check-in cycles, org-wide average</p>
+      <svg viewBox="0 0 400 130" width="100%" height="180" preserveAspectRatio="none" id="orgSpark"></svg>
+      <p class="small" style="margin:6px 0 0">7.1 → 6.8 across the trailing 6 cycles, driven mainly by Engineering and Operations.</p>
+    </div>
+
+    <div class="panel span-6">
+      <h3>Retention Alignment</h3>
+      <p class="panel-sub">Units below a 6.5 WHAT Score run retention 12–20 points below units above 7.5</p>
+      <div id="retentionBars"></div>
+      <p class="prompt-hint" style="margin-top:12px">This is the pattern the Phase 3 predictive model is meant to catch earlier — before it shows up in exit interviews.</p>
+    </div>
+
+    <div class="panel span-12">
+      <h3>Business Units</h3>
+      <p class="panel-sub">Click a unit to drill into its own KPI dashboard</p>
+      <table class="rollup-table">
+        <tr><th>Unit</th><th>People</th><th>WHAT Score</th><th>Trend</th><th>Retention</th><th>Alerts</th><th></th></tr>
+        <tr>
+          <td>Customer Success</td><td>22</td><td>7.9</td><td class="trend-up">▲ 0.7</td><td>95%</td><td>0</td>
+          <td><a class="drill-link" href="business-kpi.html?unit=cs">View unit →</a></td>
+        </tr>
+        <tr>
+          <td>Sales</td><td>34</td><td>7.2</td><td class="trend-up">▲ 0.7</td><td>91%</td><td>1</td>
+          <td><a class="drill-link" href="business-kpi.html?unit=sales">View unit →</a></td>
+        </tr>
+        <tr>
+          <td>Finance</td><td>18</td><td>7.0</td><td class="trend-flat">◆ flat</td><td>89%</td><td>0</td>
+          <td><a class="drill-link" href="business-kpi.html?unit=fin">View unit →</a></td>
+        </tr>
+        <tr>
+          <td>Operations</td><td>51</td><td>6.1</td><td class="trend-down">▼ 0.7</td><td>82%</td><td>2</td>
+          <td><a class="drill-link" href="business-kpi.html?unit=ops">View unit →</a></td>
+        </tr>
+        <tr>
+          <td>Engineering</td><td>67</td><td>5.8</td><td class="trend-down">▼ 1.2</td><td>74%</td><td>2</td>
+          <td><a class="drill-link" href="business-kpi.html?unit=eng">View unit →</a></td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="panel span-12">
+      <h3>Org-Level Alerts</h3>
+      <p class="panel-sub">Rolled up from manager-visible unit alerts — a VP sees the pattern before it becomes a resignation</p>
+      <div class="alert-list">
+        <div class="alert-card">
+          <span class="tag">Escalation</span>
+          Engineering's WHAT Score has declined for 5 consecutive cycles and completion is the lowest in the org (68%) — flagged for VP review.
+        </div>
+        <div class="alert-card">
+          <span class="tag">Trend risk</span>
+          Operations turnover is trending up alongside a declining Accountability score — same pattern the org saw before last year's attrition spike.
+        </div>
+        <div class="alert-card warn">
+          <span class="tag">Org-wide</span>
+          Org-wide Trust average is down 4% quarter over quarter, concentrated in Engineering and Operations.
+        </div>
+        <div class="alert-card good">
+          <span class="tag">Healthy</span>
+          Customer Success and Sales are both trending up with no open alerts — the strongest retention alignment in the org.
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="footer printNote">Sample data shown for concept demonstration only — not connected to a live database. See <a href="business-kpi.html">Business Unit KPI Dashboard</a> for the unit-level drill-down.</div>
+</div>
+
+<script>
+(function(){
+  const trend = [7.1,7.0,6.9,6.9,6.8,6.8];
+  const min=4,max=10,w=400,h=110,pad=10;
+  const step=(w-pad*2)/(trend.length-1);
+  const gridY = [5,7,9].map(v => h-pad-((v-min)/(max-min))*(h-pad*2));
+  const gridLines = gridY.map(y => `<line x1="${pad}" y1="${y.toFixed(1)}" x2="${w-pad}" y2="${y.toFixed(1)}" stroke="#dbe4ea" stroke-width="1"/>`).join("");
+  const pts = trend.map((v,i)=>{
+    const x=pad+i*step, y=h-pad-((v-min)/(max-min))*(h-pad*2);
+    return x.toFixed(1)+","+y.toFixed(1);
+  }).join(" ");
+  const color = trend[trend.length-1] < trend[0] ? "#9b2c2c" : "#2f7d59";
+  const dots = trend.map((v,i)=>{
+    const x=pad+i*step, y=h-pad-((v-min)/(max-min))*(h-pad*2);
+    return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="${color}" stroke="#fff" stroke-width="2"/>`;
+  }).join("");
+  document.getElementById("orgSpark").innerHTML = gridLines +
+    `<polyline points="${pts}" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>${dots}`;
+
+  const units = [
+    { name: "Customer Success", score: 7.9, retention: 95 },
+    { name: "Sales", score: 7.2, retention: 91 },
+    { name: "Finance", score: 7.0, retention: 89 },
+    { name: "Operations", score: 6.1, retention: 82 },
+    { name: "Engineering", score: 5.8, retention: 74 },
+  ];
+  function scoreColor(v){ return v < 6 ? "var(--risk)" : v < 7 ? "var(--warn)" : "var(--accent)"; }
+  document.getElementById("retentionBars").innerHTML = units.map(u => `
+    <div class="barchart-row">
+      <div class="barchart-label">${u.name}</div>
+      <div class="barchart-track"><div class="barchart-fill" style="width:${u.retention}%;background:${scoreColor(u.score)}"></div></div>
+      <div class="barchart-value">${u.retention}%</div>
+    </div>`).join("");
+})();
+</script>
+</body>
+</html>

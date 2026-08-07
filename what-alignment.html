@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WHAT Alignment Assessment</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <h1>WHAT Alignment Assessment</h1>
+    <p>The WHAT Principle: Willingness · Humility · Accountability · Trust</p>
+  </section>
+
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="what-alignment.html">WHAT Alignment</a>
+    <a href="personal-network.html">Personal Network</a>
+    <a href="erie-transformation.html">ERIE</a>
+    <a href="leadership.html">Leadership</a>
+    <a href="teaming.html">Teaming</a>
+    <a href="org-design.html">Org Design</a>
+    <a href="recovery-amends.html">Recovery &amp; Amends</a>
+    <a href="life-alignment.html">Life Alignment</a>
+    <a href="agent-prompt-library.html">Agent Prompt Library</a>
+    <a href="business-kpi.html">Business KPI Dashboard</a>
+    <a href="exec-rollup.html">Executive Roll-up</a>
+  </div>
+
+  <div class="grid">
+
+    <div class="card full">
+      <span class="chapter-tag">Chapter 6 · Defining Your Principle</span>
+      <h2>The Compass Within</h2>
+      <p class="small">A principle isn't a rule, a slogan, or a phrase on the wall — it's alive. It moves with you and quietly shapes the choices you make when no one is watching. Willingness, Humility, Accountability, and Trust became the architecture of recovery and, from there, the foundation for leading and living: each word a step, each step a turning point.</p>
+    </div>
+
+    <div class="card">
+      <h2>Assessment</h2>
+
+      <label for="willingness">Willingness</label>
+      <p class="prompt-hint">Ask: “Am I open to truth, feedback, change, and the next right step?”</p>
+      <p class="book-quote">Willingness doesn't require perfection — it only requires a crack of light: one honest moment, one act of openness that says maybe there's another way. It's permission, not desire.</p>
+      <div class="scale" data-target="willingness"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="willingnessv">5</b>/10</div>
+      <input type="hidden" id="willingness" value="5" data-score="1">
+
+      <label for="humility">Humility</label>
+      <p class="prompt-hint">Ask: “What might I be missing, and whose perspective deserves more room?”</p>
+      <p class="book-quote">Humility isn't about thinking less of yourself — it's about seeing yourself truthfully, no masks, no ego. It's the quiet strength that says: I don't have all the answers, but I'm open to learning.</p>
+      <div class="scale" data-target="humility"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="humilityv">5</b>/10</div>
+      <input type="hidden" id="humility" value="5" data-score="1">
+
+      <label for="accountability">Accountability</label>
+      <p class="prompt-hint">Ask: “What is my part, what commitment matters, and by when?”</p>
+      <p class="book-quote">Accountability is the bridge between intention and integrity — not punishment, but freedom. It's standing in the rubble of your own choices and starting to rebuild with honesty.</p>
+      <div class="scale" data-target="accountability"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="accountabilityv">5</b>/10</div>
+      <input type="hidden" id="accountability" value="5" data-score="1">
+
+      <label for="trust">Trust</label>
+      <p class="prompt-hint">Ask: “Are my words, actions, and follow-through creating confidence over time?”</p>
+      <p class="book-quote">Real trust isn't blind — it's courageous. It's choosing to believe again, not because the world is perfect, but because you're learning to be. It accumulates in small, ordinary acts of doing what you said you'd do.</p>
+      <div class="scale" data-target="trust"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="trustv">5</b>/10</div>
+      <input type="hidden" id="trust" value="5" data-score="1">
+
+      <div class="resultBox">
+        <div class="score"><span id="overall">5.0</span><span class="scoreMax"> /10</span></div>
+        <b id="level">Needs thoughtful attention</b>
+        <p class="small">Use this as a developmental signal, not a label.</p>
+      </div>
+      <button class="button primary" onclick="downloadNotes('WHAT Alignment Assessment')">Download Notes</button>
+      <button class="button" onclick="window.print()">Print / Save PDF</button>
+    </div>
+
+    <div class="card">
+      <h2>Reflection Notes</h2>
+      <label for="current">Current State</label>
+      <textarea id="current" placeholder="Where does this actually stand today — not the ideal version, the real one?"></textarea>
+      <label for="desired">Desired State</label>
+      <textarea id="desired" placeholder="What would this look like if it were working well?"></textarea>
+      <label for="next">Immediate Next Step</label>
+      <textarea id="next" placeholder="What is the one specific action you'll take, and by when?"></textarea>
+      <label for="success">What will success look like?</label>
+      <textarea id="success" placeholder="How will you — or someone else — know this actually improved?"></textarea>
+    </div>
+
+    <div class="card">
+      <h2>Go Deeper</h2>
+      <p class="prompt-hint">These questions turn a score into a real picture. The more you fill in, the more specific the agent below can be.</p>
+      <label for="lowStory">What's the story behind your lowest score above?</label>
+      <textarea id="lowStory" placeholder="What happened, or what keeps happening, that led to this number?"></textarea>
+      <label for="pattern">What have you noticed yourself doing — or avoiding — lately that reflects this?</label>
+      <textarea id="pattern" placeholder="A specific recent example, not a general impression."></textarea>
+      <label for="support">Who could help you continue to develop this, and how would you ask?</label>
+      <textarea id="support" placeholder="Name the person and the actual ask, not just 'someone.'"></textarea>
+    </div>
+
+    <div class="card full">
+      <h2>Discovering Your Principle</h2>
+      <p class="prompt-hint">You don't create your Principle — you uncover it. It's written in the moments that mattered most: the times you stood up for something bigger than yourself, or the times you failed and learned who you didn't want to be again.</p>
+      <ul class="examples">
+        <li>What have I always known to be true, even when I ignored it?</li>
+        <li>When did I feel most alive, authentic, and at peace?</li>
+        <li>What values have I betrayed — and what did it cost me?</li>
+        <li>What behavior in myself do I want to make non-negotiable from this point forward?</li>
+      </ul>
+      <label for="northStar">Write your answer, without editing or performing — just the truth</label>
+      <textarea id="northStar" placeholder="Patterns will emerge. Certain phrases will feel heavy — others, freeing. That's your North Star beginning to speak."></textarea>
+    </div>
+
+    <div class="card full">
+      <span class="chapter-tag">Phase 2 Preview <span class="phase-badge" style="margin-left:8px">Concept</span></span>
+      <h2>What This Adds With Memory &amp; Trending</h2>
+      <p class="prompt-hint">Illustrative sample data — shows what this dashboard looks like once Phase 1's database exists and Phase 2 gives the bot memory. Nothing below is wired to a real submission history yet.</p>
+      <div class="two-col">
+        <div>
+          <h3 style="margin:0 0 4px">Score Trend — Last 6 Check-ins</h3>
+          <svg viewBox="0 0 320 100" width="100%" height="150" preserveAspectRatio="none" id="p2Spark"></svg>
+          <p class="small" id="p2Caption"></p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 4px">Progressive Check-in Checklist</h3>
+          <div class="checklist-compact">
+            <div class="checklist-item carried"><input type="checkbox" checked disabled><span>Trust score below 6 — <i>flagged last cycle, still open</i></span></div>
+            <div class="checklist-item carried"><input type="checkbox" checked disabled><span>Had the conversation named under "who could help" — <i>completed since last cycle</i></span></div>
+            <div class="checklist-item"><input type="checkbox"><span>Willingness score improved since the last flagged low moment</span></div>
+            <div class="checklist-item"><input type="checkbox"><span>New North Star language captured this cycle</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="mock-chat" style="margin-top:16px">
+        <h3 style="margin:0 0 6px">Bot With Memory — Concept Example</h3>
+        <div class="chat">
+          <div class="chatlog">
+            <div class="msg user">How am I doing on Trust since last time?</div>
+            <div class="msg assistant"><b>Agent:</b> Good job — Trust moved from 5.4 to 6.6 since I flagged it last cycle, and you had the conversation with Sam you said you would. But Humility is still your lowest score, and you haven't answered what you might be missing that others can see. Want to sit with that question now?</div>
+          </div>
+          <div class="chatbar"><input placeholder="Available once Phase 2's memory layer ships..." disabled><button class="button primary" disabled>Ask</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card full bot">
+      <h2>WHAT Alignment Assessment Agent</h2>
+      <div class="chat">
+        <div class="chatlog" id="chatlog"></div>
+        <div class="chips" id="botchips"></div>
+        <div class="chatbar">
+          <input id="botinput" placeholder="Ask what this means or what to do next...">
+          <button class="button primary" id="sendbot">Ask</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="footer">The WHAT Principle | Tools Platform starter suite. Content expanded from Chapter 6, "Defining Your Principle." Use as a conversation starter, not a final judgment.</div>
+</div>
+<script src="what-agent.js"></script>
+<script>window.addEventListener('DOMContentLoaded',()=>initAgent('WHAT Alignment Assessment',()=>{return {scores:Object.fromEntries(["willingness", "humility", "accountability", "trust"].map(id=>[id,num(id)])), signal:"The lowest principle score is the best place to begin because it shows where one focused action can create movement.", reflection: val('desired')||'Where is the greatest opportunity to continue to develop alignment?', step: val('next')||''};}));</script>
+<script>
+(function(){
+  var trend=[5.6,5.9,6.1,6.3,6.5,6.7];
+  var min=4,max=10,w=320,h=100,pad=10;
+  var step=(w-pad*2)/(trend.length-1);
+  var gridY=[5,7,9].map(function(v){return h-pad-((v-min)/(max-min))*(h-pad*2);});
+  var gridLines=gridY.map(function(y){return '<line x1="'+pad+'" y1="'+y.toFixed(1)+'" x2="'+(w-pad)+'" y2="'+y.toFixed(1)+'" stroke="#dbe4ea" stroke-width="1"/>';}).join('');
+  var pts=trend.map(function(v,i){var x=pad+i*step,y=h-pad-((v-min)/(max-min))*(h-pad*2);return x.toFixed(1)+','+y.toFixed(1);}).join(' ');
+  var color = trend[trend.length-1] >= trend[0] ? '#2f7d59' : '#9b2c2c';
+  var dots=trend.map(function(v,i){var x=pad+i*step,y=h-pad-((v-min)/(max-min))*(h-pad*2);return '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="4" fill="'+color+'" stroke="#fff" stroke-width="2"/>';}).join('');
+  document.getElementById('p2Spark').innerHTML = gridLines + '<polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' + dots;
+  document.getElementById('p2Caption').textContent = trend[0].toFixed(1)+' → '+trend[trend.length-1].toFixed(1)+' across the last 6 check-in cycles.';
+})();
+</script>
+</body>
+</html>

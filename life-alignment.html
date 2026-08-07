@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life Alignment Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <h1>Life Alignment Dashboard</h1>
+    <p>The WHAT Principle: Willingness · Humility · Accountability · Trust</p>
+  </section>
+
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="what-alignment.html">WHAT Alignment</a>
+    <a href="personal-network.html">Personal Network</a>
+    <a href="erie-transformation.html">ERIE</a>
+    <a href="leadership.html">Leadership</a>
+    <a href="teaming.html">Teaming</a>
+    <a href="org-design.html">Org Design</a>
+    <a href="recovery-amends.html">Recovery &amp; Amends</a>
+    <a href="life-alignment.html">Life Alignment</a>
+    <a href="agent-prompt-library.html">Agent Prompt Library</a>
+    <a href="business-kpi.html">Business KPI Dashboard</a>
+    <a href="exec-rollup.html">Executive Roll-up</a>
+  </div>
+
+  <div class="grid">
+
+    <div class="card full">
+      <span class="chapter-tag">Elasticity, applied to a life</span>
+      <h2>Bend Without Breaking</h2>
+      <p class="small">Change and balance work through elasticity — the capacity to bend without breaking, to stretch toward what matters and contract back to focus.</p>
+      <p class="book-quote">Life stays healthy the same way an organization does: not by avoiding tension, but by moving through it with rhythm instead of rigidity.</p>
+    </div>
+
+    <div class="card">
+      <h2>Assessment</h2>
+      <label for="family">Family</label>
+      <div class="scale" data-target="family"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="familyv">5</b>/10</div>
+      <input type="hidden" id="family" value="5" data-score="1">
+
+      <label for="career">Career</label>
+      <div class="scale" data-target="career"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="careerv">5</b>/10</div>
+      <input type="hidden" id="career" value="5" data-score="1">
+
+      <label for="health">Health</label>
+      <div class="scale" data-target="health"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="healthv">5</b>/10</div>
+      <input type="hidden" id="health" value="5" data-score="1">
+
+      <label for="spiritual">Spiritual</label>
+      <div class="scale" data-target="spiritual"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="spiritualv">5</b>/10</div>
+      <input type="hidden" id="spiritual" value="5" data-score="1">
+
+      <label for="community">Community</label>
+      <div class="scale" data-target="community"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="communityv">5</b>/10</div>
+      <input type="hidden" id="community" value="5" data-score="1">
+
+      <label for="financial">Financial</label>
+      <div class="scale" data-target="financial"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="financialv">5</b>/10</div>
+      <input type="hidden" id="financial" value="5" data-score="1">
+
+      <label for="growth">Personal Growth</label>
+      <div class="scale" data-target="growth"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" data-value="5">5</button><button type="button" data-value="6">6</button><button type="button" data-value="7">7</button><button type="button" data-value="8">8</button><button type="button" data-value="9">9</button><button type="button" data-value="10">10</button></div>
+      <div class="scaleReadout">Selected: <b id="growthv">5</b>/10</div>
+      <input type="hidden" id="growth" value="5" data-score="1">
+
+      <div class="resultBox">
+        <div class="score"><span id="overall">5.0</span><span class="scoreMax"> /10</span></div>
+        <b id="level">Needs thoughtful attention</b>
+        <p class="small">Use this as a developmental signal, not a label.</p>
+      </div>
+      <button class="button primary" onclick="downloadNotes('Life Alignment Dashboard')">Download Notes</button>
+      <button class="button" onclick="window.print()">Print / Save PDF</button>
+    </div>
+
+    <div class="card">
+      <h2>Reflection Notes</h2>
+      <label for="current">Current State</label>
+      <textarea id="current" placeholder="Where does this actually stand today — not the ideal version, the real one?"></textarea>
+      <label for="desired">Desired State</label>
+      <textarea id="desired" placeholder="What would this look like if it were working well?"></textarea>
+      <label for="next">Immediate Next Step</label>
+      <textarea id="next" placeholder="What is the one specific action you'll take, and by when?"></textarea>
+      <label for="success">What will success look like?</label>
+      <textarea id="success" placeholder="How will you — or someone else — know this actually improved?"></textarea>
+    </div>
+
+    <div class="card">
+      <h2>Go Deeper</h2>
+      <p class="prompt-hint">A number tells you where you stand; a sentence tells you why.</p>
+      <label for="imbalance">Which area is most out of balance right now, and why?</label>
+      <textarea id="imbalance" placeholder="The area you'd rather not look at closely is usually the answer."></textarea>
+      <label for="smallChange">What's one small change this week that would move the needle?</label>
+      <textarea id="smallChange" placeholder="Small enough that you'll actually do it this week."></textarea>
+      <label for="costOfNothing">What happens if nothing changes here in the next six months?</label>
+      <textarea id="costOfNothing" placeholder="Be honest about the trajectory, not just the current state."></textarea>
+    </div>
+
+    <div class="card full">
+      <h2>Where Are You Rigid, and Where Are You Stretched Too Thin?</h2>
+      <p class="prompt-hint">Elasticity isn't about doing more everywhere at once — it's stretching with purpose toward what matters, and contracting back to focus elsewhere without guilt.</p>
+      <label for="rigidArea">Which of the areas above have you been holding too rigidly — afraid to let anything shift?</label>
+      <textarea id="rigidArea" placeholder="Where has 'the way it's always been' stopped serving you?"></textarea>
+      <label for="overstretched">Which area are you stretched so thin in that it's close to tearing, not bending?</label>
+      <textarea id="overstretched" placeholder="Where is the tension no longer productive?"></textarea>
+    </div>
+
+    <div class="card full">
+      <span class="chapter-tag">Phase 2 Preview <span class="phase-badge" style="margin-left:8px">Concept</span></span>
+      <h2>What This Adds With Memory &amp; Trending</h2>
+      <p class="prompt-hint">Illustrative sample data — shows what this dashboard looks like once Phase 1's database exists and Phase 2 gives the bot memory. Nothing below is wired to a real submission history yet.</p>
+      <div class="two-col">
+        <div>
+          <h3 style="margin:0 0 4px">Score Trend — Last 6 Check-ins</h3>
+          <svg viewBox="0 0 320 100" width="100%" height="150" preserveAspectRatio="none" id="p2Spark"></svg>
+          <p class="small" id="p2Caption"></p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 4px">Progressive Check-in Checklist</h3>
+          <div class="checklist-compact">
+            <div class="checklist-item carried"><input type="checkbox" checked disabled><span>Overstretched area (Career) — <i>flagged last cycle, still open</i></span></div>
+            <div class="checklist-item carried"><input type="checkbox" checked disabled><span>Small change named last cycle — <i>completed since then</i></span></div>
+            <div class="checklist-item"><input type="checkbox"><span>Rigid area reassessed this cycle</span></div>
+            <div class="checklist-item"><input type="checkbox"><span>New domain scored lowest this cycle, if different</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="mock-chat" style="margin-top:16px">
+        <h3 style="margin:0 0 6px">Bot With Memory — Concept Example</h3>
+        <div class="chat">
+          <div class="chatlog">
+            <div class="msg user">Did that small change actually help?</div>
+            <div class="msg assistant"><b>Agent:</b> Good job — you made the small change you named (blocking off Sunday evenings), and Family moved from 5.0 to 6.6. But Career is still the area you flagged as stretched too thin, and it hasn't moved. What would it take to actually contract there instead of just noting it?</div>
+          </div>
+          <div class="chatbar"><input placeholder="Available once Phase 2's memory layer ships..." disabled><button class="button primary" disabled>Ask</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card full bot">
+      <h2>Life Alignment Dashboard Agent</h2>
+      <div class="chat">
+        <div class="chatlog" id="chatlog"></div>
+        <div class="chips" id="botchips"></div>
+        <div class="chatbar">
+          <input id="botinput" placeholder="Ask what this means or what to do next...">
+          <button class="button primary" id="sendbot">Ask</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="footer">The WHAT Principle | Tools Platform starter suite. Content expanded with the book's elasticity concept applied to life balance. Use as a conversation starter, not a final judgment.</div>
+</div>
+<script src="what-agent.js"></script>
+<script>window.addEventListener('DOMContentLoaded',()=>initAgent('Life Alignment Dashboard',()=>{return {scores:Object.fromEntries(["family", "career", "health", "spiritual", "community", "financial", "growth"].map(id=>[id,num(id)])), signal:"Life alignment improves when one honest next step strengthens the area carrying the most weight.", reflection: val('desired')||'Where is the greatest opportunity to continue to develop alignment?', step: val('next')||''};}));</script>
+<script>
+(function(){
+  var trend=[5.4,5.6,5.8,6.0,6.1,6.3];
+  var min=4,max=10,w=320,h=100,pad=10;
+  var step=(w-pad*2)/(trend.length-1);
+  var gridY=[5,7,9].map(function(v){return h-pad-((v-min)/(max-min))*(h-pad*2);});
+  var gridLines=gridY.map(function(y){return '<line x1="'+pad+'" y1="'+y.toFixed(1)+'" x2="'+(w-pad)+'" y2="'+y.toFixed(1)+'" stroke="#dbe4ea" stroke-width="1"/>';}).join('');
+  var pts=trend.map(function(v,i){var x=pad+i*step,y=h-pad-((v-min)/(max-min))*(h-pad*2);return x.toFixed(1)+','+y.toFixed(1);}).join(' ');
+  var color = trend[trend.length-1] >= trend[0] ? '#2f7d59' : '#9b2c2c';
+  var dots=trend.map(function(v,i){var x=pad+i*step,y=h-pad-((v-min)/(max-min))*(h-pad*2);return '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="4" fill="'+color+'" stroke="#fff" stroke-width="2"/>';}).join('');
+  document.getElementById('p2Spark').innerHTML = gridLines + '<polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' + dots;
+  document.getElementById('p2Caption').textContent = trend[0].toFixed(1)+' → '+trend[trend.length-1].toFixed(1)+' across the last 6 check-in cycles.';
+})();
+</script>
+</body>
+</html>

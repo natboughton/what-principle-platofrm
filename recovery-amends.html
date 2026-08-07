@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recovery & Amends Tool</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <h1>Recovery &amp; Amends Tool</h1>
+    <p>The WHAT Principle: Willingness · Humility · Accountability · Trust</p>
+  </section>
+
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="what-alignment.html">WHAT Alignment</a>
+    <a href="personal-network.html">Personal Network</a>
+    <a href="erie-transformation.html">ERIE</a>
+    <a href="leadership.html">Leadership</a>
+    <a href="teaming.html">Teaming</a>
+    <a href="org-design.html">Org Design</a>
+    <a href="recovery-amends.html">Recovery &amp; Amends</a>
+    <a href="life-alignment.html">Life Alignment</a>
+    <a href="agent-prompt-library.html">Agent Prompt Library</a>
+    <a href="business-kpi.html">Business KPI Dashboard</a>
+    <a href="exec-rollup.html">Executive Roll-up</a>
+  </div>
+
+  <div class="grid">
+
+    <div class="card full">
+      <span class="chapter-tag">Chapter 9 · Apology vs. Amends — The Work of Repair</span>
+      <h2>From Sorry to Sincere</h2>
+      <p class="small">There comes a point when words are no longer enough. Apologies, no matter how eloquent, are spoken from the mouth outward. Amends are spoken from the heart outward — through action, through accountability, through sustained change.</p>
+      <table class="mini-table">
+        <tr><th>Aspect</th><th>Apology</th><th>Amends</th></tr>
+        <tr><td>Motivation</td><td>To relieve guilt</td><td>To restore relationship</td></tr>
+        <tr><td>Expression</td><td>Words</td><td>Actions</td></tr>
+        <tr><td>Focus</td><td>Regret</td><td>Responsibility</td></tr>
+        <tr><td>Outcome</td><td>Acknowledgment</td><td>Healing and repair</td></tr>
+      </table>
+      <p class="book-quote">If an apology says "I'm sorry," an amend says "here's how I'm changing." Amends = Apology + Accountability + Action.</p>
+    </div>
+
+    <div class="card">
+      <h2>Recovery Alignment</h2>
+      <label for="sobriety">Sobriety / Daily Practice</label>
+      <textarea id="sobriety" placeholder="What does the daily practice actually look like right now?"></textarea>
+      <label for="service">Service</label>
+      <textarea id="service" placeholder="Where are you showing up for others, even in a small way?"></textarea>
+      <label for="support">Support Network</label>
+      <textarea id="support" placeholder="Who do you actually call, not just who you'd like to call?"></textarea>
+      <label for="spiritual">Spiritual Practice</label>
+      <textarea id="spiritual" placeholder="Whatever grounds you — prayer, meditation, nature, meetings, journaling."></textarea>
+      <label for="trigger">What typically triggers this pattern?</label>
+      <textarea id="trigger" placeholder="Person, place, feeling, or situation — be specific."></textarea>
+      <label for="earlyWarning">What would slipping back into old behavior look like, and how would you notice it early?</label>
+      <textarea id="earlyWarning" placeholder="The small, early sign — before it becomes a full relapse of the pattern."></textarea>
+    </div>
+
+    <div class="card">
+      <h2>Apology vs. Amends</h2>
+      <p class="prompt-hint">A hollow apology can sound right but feel wrong — people can feel the difference between "I'm sorry" about their pain and "I'm sorry" about our own discomfort.</p>
+      <label for="harm">What happened?</label>
+      <textarea id="harm" placeholder="Just the facts — what happened, without justifying it yet."></textarea>
+      <label for="impact">What was the impact?</label>
+      <textarea id="impact" placeholder="As they would describe it, not as you'd explain it."></textarea>
+      <label for="part">What is my part?</label>
+      <textarea id="part" placeholder="Your part only — not their part, not the circumstances."></textarea>
+      <label for="repair">What action would repair or rebuild trust?</label>
+      <p class="prompt-hint">Not "I'm sorry I yelled at you" — closer to "I've been working on managing my anger differently — I started therapy and I'm practicing pausing before reacting."</p>
+      <textarea id="repair" placeholder="An action, not an apology. What would you actually do?"></textarea>
+    </div>
+
+    <div class="card full">
+      <h2>Living the WHAT Principle: Daily Repair</h2>
+      <p class="prompt-hint">When you live the WHAT Principle, apology and amends stop being events — they become daily spiritual hygiene. Small moments where repair happens in real time: catching yourself in defensiveness and choosing to listen instead; owning a mistake before someone else points it out; saying "I was wrong" and meaning it.</p>
+      <label for="dailyRepair">Where did a small, real-time repair happen — or need to happen — today?</label>
+      <textarea id="dailyRepair" placeholder="Not the big amend — the small, daily one."></textarea>
+    </div>
+
+    <div class="card full">
+      <h2>Next Right Step</h2>
+      <textarea id="next" placeholder="What is the one specific action you'll take, and by when?"></textarea>
+      <button class="button primary" onclick="downloadNotes('Recovery and Amends Tool')">Download Notes</button>
+      <button class="button" onclick="window.print()">Print / Save PDF</button>
+    </div>
+
+    <div class="card full">
+      <span class="chapter-tag">Phase 2 Preview <span class="phase-badge" style="margin-left:8px">Concept</span></span>
+      <h2>What This Adds With Memory &amp; Trending</h2>
+      <p class="prompt-hint">Illustrative sample data — shows what this dashboard looks like once Phase 1's database exists and Phase 2 gives the bot memory. Nothing below is wired to a real submission history yet.</p>
+      <div class="two-col">
+        <div>
+          <h3 style="margin:0 0 4px">Daily Repair Consistency — Last 6 Check-ins</h3>
+          <svg viewBox="0 0 320 100" width="100%" height="150" preserveAspectRatio="none" id="p2Spark"></svg>
+          <p class="small" id="p2Caption"></p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 4px">Progressive Check-in Checklist</h3>
+          <div class="checklist-compact">
+            <div class="checklist-item carried"><input type="checkbox" checked disabled><span>Early warning sign named — <i>flagged last cycle, still open</i></span></div>
+            <div class="checklist-item carried"><input type="checkbox" checked disabled><span>Amends action from last entry — <i>completed since last cycle</i></span></div>
+            <div class="checklist-item"><input type="checkbox"><span>New daily repair moment logged this cycle</span></div>
+            <div class="checklist-item"><input type="checkbox"><span>Any new trigger identified this cycle</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="mock-chat" style="margin-top:16px">
+        <h3 style="margin:0 0 6px">Bot With Memory — Concept Example</h3>
+        <div class="chat">
+          <div class="chatlog">
+            <div class="msg user">Did the amends I made actually rebuild trust?</div>
+            <div class="msg assistant"><b>Agent:</b> Good job — you followed through on the amends action you named last time (starting therapy, not just apologizing), and the relationship you were working on responded well. But the early warning sign you flagged — isolating instead of calling your sponsor — happened again this cycle. What's making that harder to catch early?</div>
+          </div>
+          <div class="chatbar"><input placeholder="Available once Phase 2's memory layer ships..." disabled><button class="button primary" disabled>Ask</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card full bot">
+      <h2>Recovery &amp; Amends Agent</h2>
+      <div class="chat">
+        <div class="chatlog" id="chatlog"></div>
+        <div class="chips" id="botchips"></div>
+        <div class="chatbar">
+          <input id="botinput" placeholder="Ask whether this is an apology, amends, or next right step...">
+          <button class="button primary" id="sendbot">Ask</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="footer">The WHAT Principle | Tools Platform starter suite. Content expanded from Chapter 9, "Apology vs. Amends — The Work of Repair." Use as a conversation starter, not a final judgment.</div>
+</div>
+<script src="what-agent.js"></script>
+<script>window.addEventListener('DOMContentLoaded',()=>initAgent('Recovery and Amends',()=>({scores:{willingness:6,humility:6,accountability:5,trust:5}, signal:'This may be an opportunity to move from words to repair through ownership, humility, and a clear action.', reflection: val('part')||'What is my part, and what action would rebuild trust without expecting a certain response?', step: val('repair')||val('next')})));</script>
+<script>
+(function(){
+  var trend=[5.0,5.4,5.8,6.0,6.2,6.4];
+  var min=4,max=10,w=320,h=100,pad=10;
+  var step=(w-pad*2)/(trend.length-1);
+  var gridY=[5,7,9].map(function(v){return h-pad-((v-min)/(max-min))*(h-pad*2);});
+  var gridLines=gridY.map(function(y){return '<line x1="'+pad+'" y1="'+y.toFixed(1)+'" x2="'+(w-pad)+'" y2="'+y.toFixed(1)+'" stroke="#dbe4ea" stroke-width="1"/>';}).join('');
+  var pts=trend.map(function(v,i){var x=pad+i*step,y=h-pad-((v-min)/(max-min))*(h-pad*2);return x.toFixed(1)+','+y.toFixed(1);}).join(' ');
+  var color = trend[trend.length-1] >= trend[0] ? '#2f7d59' : '#9b2c2c';
+  var dots=trend.map(function(v,i){var x=pad+i*step,y=h-pad-((v-min)/(max-min))*(h-pad*2);return '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="4" fill="'+color+'" stroke="#fff" stroke-width="2"/>';}).join('');
+  document.getElementById('p2Spark').innerHTML = gridLines + '<polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' + dots;
+  document.getElementById('p2Caption').textContent = trend[0].toFixed(1)+' → '+trend[trend.length-1].toFixed(1)+' across the last 6 check-in cycles.';
+})();
+</script>
+</body>
+</html>

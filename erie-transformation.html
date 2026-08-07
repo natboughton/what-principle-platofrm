@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ERIE Transformation Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <h1>ERIE Transformation Dashboard</h1>
+    <p>The WHAT Principle: Willingness · Humility · Accountability · Trust</p>
+  </section>
+
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="what-alignment.html">WHAT Alignment</a>
+    <a href="personal-network.html">Personal Network</a>
+    <a href="erie-transformation.html">ERIE</a>
+    <a href="leadership.html">Leadership</a>
+    <a href="teaming.html">Teaming</a>
+    <a href="org-design.html">Org Design</a>
+    <a href="recovery-amends.html">Recovery &amp; Amends</a>
+    <a href="life-alignment.html">Life Alignment</a>
+    <a href="agent-prompt-library.html">Agent Prompt Library</a>
+    <a href="business-kpi.html">Business KPI Dashboard</a>
+    <a href="exec-rollup.html">Executive Roll-up</a>
+  </div>
+
+  <div class="grid">
+
+    <div class="card full">
+      <span class="chapter-tag">Chapter 9 · Leading Change with Clarity and Courage</span>
+      <h2>ERIE Strategy Planning</h2>
+      <p class="small">Use ERIE to move from noise to action: Eliminate, Reduce, Innovate, Expand — the bridge between where your team is now and where it needs to go.</p>
+      <p class="book-quote">"Change is never just operational — it's deeply emotional. Most leaders make the mistake of managing activity instead of energy — jumping to what needs to get done before helping people understand why we must move and how we'll get there."</p>
+    </div>
+
+    <div class="card full">
+      <h2>Current State → Future State</h2>
+      <p class="small">You can't ask people to cross a bridge if you haven't shown them where they're standing — and vision alone doesn't move people, belonging does.</p>
+      <div class="two-col">
+        <div>
+          <p class="prompt-hint">The current state is familiar, even when it's flawed — people often feel safe but stagnant, busy but unclear, comfortable but uninspired. "You can't build the future on unspoken truths."</p>
+          <label for="currentState">Name the current state, honestly</label>
+          <textarea id="currentState" placeholder="Where is your team standing right now — really? Safe but stagnant? Busy but unclear?"></textarea>
+        </div>
+        <div>
+          <p class="prompt-hint">The future state is where strategy meets story — but people only move toward a future they can see themselves in. "The future isn't what we tell people to do — it's what we invite them to build."</p>
+          <label for="futureState">Name the future state people can see themselves in</label>
+          <textarea id="futureState" placeholder="What does 'better' actually look like — and how would someone on your team know they belong in it?"></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="card full">
+      <h2>Where Is Your Team on the Change Curve?</h2>
+      <p class="small">Pick the stage that matches how your team feels right now — it points to which ERIE phase and leadership behavior matter most today.</p>
+      <div class="picker-row" id="curveRow">
+        <button type="button" class="picker-btn" data-stage="0"><strong>Shock &amp; Denial</strong>“Why are we doing this?”</button>
+        <button type="button" class="picker-btn" data-stage="1"><strong>Resistance &amp; Frustration</strong>“This is hard.”</button>
+        <button type="button" class="picker-btn" data-stage="2"><strong>Exploration &amp; Learning</strong>“Let's try something new.”</button>
+        <button type="button" class="picker-btn" data-stage="3"><strong>Commitment &amp; Ownership</strong>“This works.”</button>
+      </div>
+      <input type="hidden" id="curveStage" value="">
+      <dl class="reveal" id="curveDetail">
+        <dt>ERIE focus</dt><dd id="curveFocus"></dd>
+        <dt>Leadership behavior</dt><dd id="curveBehavior"></dd>
+      </dl>
+    </div>
+
+    <div class="card">
+      <h2>Eliminate</h2>
+      <p class="small">Ask: “What no longer serves us?”</p>
+      <p class="book-quote">"Elimination is the art of making space for what matters most."</p>
+      <ul class="examples">
+        <li>Outdated reports, redundant systems, legacy thinking</li>
+        <li>Activities that check boxes but create no value</li>
+        <li>Behaviors that protect ego rather than purpose</li>
+      </ul>
+      <span class="pill">Denial → Truth</span>
+      <textarea id="eliminate" placeholder="What's taking up space without earning it anymore?"></textarea>
+    </div>
+
+    <div class="card">
+      <h2>Reduce</h2>
+      <p class="small">Ask: “What can we simplify?”</p>
+      <p class="book-quote">"Reducing is not about doing less — it's about doing what matters with greater excellence."</p>
+      <ul class="examples">
+        <li>Simplify communication channels</li>
+        <li>Shorten approval chains</li>
+        <li>Prioritize two or three big rocks instead of ten small ones</li>
+      </ul>
+      <span class="pill">Chaos → Clarity</span>
+      <textarea id="reduce" placeholder="What could shrink without disappearing entirely?"></textarea>
+    </div>
+
+    <div class="card">
+      <h2>Innovate</h2>
+      <p class="small">Ask: “What needs to be reimagined?”</p>
+      <p class="book-quote">"Innovation isn't a department — it's a mindset."</p>
+      <ul class="examples">
+        <li>Redesign roles for collaboration, not control</li>
+        <li>Create pilot programs to test ideas safely</li>
+        <li>Reward curiosity, not just compliance</li>
+      </ul>
+      <span class="pill">Certainty → Curiosity</span>
+      <textarea id="innovate" placeholder="What hasn't been tried yet, or hasn't been tried seriously?"></textarea>
+    </div>
+
+    <div class="card">
+      <h2>Expand</h2>
+      <p class="small">Ask: “What's working, and how do we scale it?”</p>
+      <p class="book-quote">"Expansion isn't about getting bigger — it's about getting better together."</p>
+      <ul class="examples">
+        <li>Celebrate small wins publicly</li>
+        <li>Replicate best practices across teams</li>
+        <li>Invest in people who model the future-state mindset</li>
+      </ul>
+      <span class="pill">Initiative → Integration</span>
+      <textarea id="expand" placeholder="What's already working that deserves more time or resources?"></textarea>
+    </div>
+
+    <div class="card full">
+      <h2>Elasticity — Direction, Execution, Culture</h2>
+      <p class="small">Elasticity is the invisible thread connecting these three — the capacity to bend without breaking, to stretch with purpose rather than stretch until something tears.</p>
+      <div class="two-col">
+        <div>
+          <p class="prompt-hint">A rigid vision can paralyze innovation. Elastic direction holds strategy with open hands — clear enough to guide, flexible enough to evolve.</p>
+          <label for="direction">Direction</label>
+          <textarea id="direction" placeholder="Are we still aligned with what matters most, or defending yesterday's strategy?"></textarea>
+        </div>
+        <div>
+          <p class="prompt-hint">Rigid execution kills creativity; chaotic execution kills trust. Elastic execution lives in the tension between the two — pivoting without panic.</p>
+          <label for="execution">Execution</label>
+          <textarea id="execution" placeholder="Where is our execution too rigid, or too chaotic, right now?"></textarea>
+        </div>
+      </div>
+      <p class="prompt-hint">Elastic cultures hold both accountability and grace — they bend with empathy and stand firm on values, so people grow from pressure instead of breaking under it.</p>
+      <label for="culture">Culture</label>
+      <textarea id="culture" placeholder="Where does our culture need to hold both accountability and grace at the same time?"></textarea>
+    </div>
+
+    <div class="card full">
+      <label for="next">Immediate Next Step</label>
+      <textarea id="next" placeholder="What is the one specific action you'll take, and by when?"></textarea>
+      <button class="button primary" onclick="downloadNotes('ERIE Transformation Dashboard')">Download Notes</button>
+      <button class="button" onclick="window.print()">Print / Save PDF</button>
+    </div>
+
+    <div class="card full">
+      <h2>What's In The Way?</h2>
+      <p class="prompt-hint">Tools don't create change — people do. A SWOT analysis can reveal your weaknesses, but it can't give you the courage to confront them. ERIE gets stuck when the "why not yet" stays unspoken.</p>
+      <label for="eliminateWhy">What has kept you from eliminating this already?</label>
+      <textarea id="eliminateWhy" placeholder="Habit, fear, obligation, or something else?"></textarea>
+      <label for="cost">What would it cost — in time, energy, or trust — to keep doing this the same way for another 90 days?</label>
+      <textarea id="cost" placeholder="Name it concretely — hours, trust, morale, money."></textarea>
+    </div>
+
+    <div class="card full">
+      <h2>Battlefield Fatigue Check</h2>
+      <p class="prompt-hint">Change doesn't fail because people are lazy or resistant by nature — it fails because they're human. Employees are often asked to transform how they work while still keeping up with existing demands — like rebuilding the battlefield while the fight is still going on. Successful change isn't just strategy, it's capacity.</p>
+      <label for="capacity">Where is your team running out of capacity, not commitment?</label>
+      <textarea id="capacity" placeholder="Where are people exhausted, disengaged, or cynical — not because they don't care, but because they're tapped out?"></textarea>
+    </div>
+
+    <div class="card full">
+      <span class="chapter-tag">Phase 2 Preview <span class="phase-badge" style="margin-left:8px">Concept</span></span>
+      <h2>What This Adds With Memory &amp; Trending</h2>
+      <p class="prompt-hint">Illustrative sample data — shows what this dashboard looks like once Phase 1's database exists and Phase 2 gives the bot memory. Nothing below is wired to a real submission history yet.</p>
+      <div class="two-col">
+        <div>
+          <h3 style="margin:0 0 4px">Elasticity Trend — Last 6 Check-ins</h3>
+          <svg viewBox="0 0 320 100" width="100%" height="150" preserveAspectRatio="none" id="p2Spark"></svg>
+          <p class="small" id="p2Caption"></p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 4px">Progressive Check-in Checklist</h3>
+          <div class="checklist-compact">
+            <div class="checklist-item carried"><input type="checkbox" checked disabled><span>Eliminate item (weekly status meeting) — <i>flagged last cycle, still open</i></span></div>
+            <div class="checklist-item carried"><input type="checkbox" checked disabled><span>Change Curve stage reassessed for the team — <i>completed since last cycle</i></span></div>
+            <div class="checklist-item"><input type="checkbox"><span>Innovate initiative launched this cycle</span></div>
+            <div class="checklist-item"><input type="checkbox"><span>Battlefield fatigue capacity re-checked</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="mock-chat" style="margin-top:16px">
+        <h3 style="margin:0 0 6px">Bot With Memory — Concept Example</h3>
+        <div class="chat">
+          <div class="chatlog">
+            <div class="msg user">Did the change I made actually move anything?</div>
+            <div class="msg assistant"><b>Agent:</b> Good job — you eliminated the redundant status meeting like you planned, and Culture moved from 5.7 to 6.5. But the Innovate initiative you flagged as "not started" is still marked that way. What's actually blocking it?</div>
+          </div>
+          <div class="chatbar"><input placeholder="Available once Phase 2's memory layer ships..." disabled><button class="button primary" disabled>Ask</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card full bot">
+      <h2>ERIE Strategy Agent</h2>
+      <div class="chat">
+        <div class="chatlog" id="chatlog"></div>
+        <div class="chips" id="botchips"></div>
+        <div class="chatbar">
+          <input id="botinput" placeholder="Ask what to eliminate, reduce, innovate, or expand...">
+          <button class="button primary" id="sendbot">Ask</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">The WHAT Principle | Tools Platform starter suite. Content expanded from Chapter 9, "Leading Change with Clarity and Courage: The ERIE Framework." Use as a conversation starter, not a final judgment.</div>
+</div>
+
+<script src="what-agent.js"></script>
+<script>
+  // Change Curve stage picker — self-contained, doesn't touch what-agent.js
+  (function () {
+    var STAGES = [
+      { focus: "Eliminate", behavior: "Name reality with empathy. Tell the truth early and often." },
+      { focus: "Reduce", behavior: "Simplify expectations. Create quick wins. Listen more than talk." },
+      { focus: "Innovate", behavior: "Encourage experimentation. Reward effort, not just results." },
+      { focus: "Expand", behavior: "Reinforce behaviors. Celebrate progress. Align systems with values." }
+    ];
+    var row = document.getElementById('curveRow');
+    var detail = document.getElementById('curveDetail');
+    var focusEl = document.getElementById('curveFocus');
+    var behaviorEl = document.getElementById('curveBehavior');
+    var hidden = document.getElementById('curveStage');
+
+    row.querySelectorAll('.picker-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        row.querySelectorAll('.picker-btn').forEach(function (b) { b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+        var idx = parseInt(btn.getAttribute('data-stage'), 10);
+        var stage = STAGES[idx];
+        focusEl.textContent = stage.focus;
+        behaviorEl.textContent = stage.behavior;
+        detail.classList.add('is-shown');
+        hidden.value = btn.querySelector('strong').textContent;
+      });
+    });
+  })();
+
+  window.addEventListener('DOMContentLoaded', () => initAgent('ERIE', () => ({
+    scores: { willingness: 6, humility: 6, accountability: 6, trust: 6 },
+    signal: 'Your ERIE notes are a way to simplify the situation and create positive movement without overcomplicating the work. Change is rarely a strategy problem — it\'s usually a capacity and clarity problem, which is why Current State, the Change Curve stage, and Elasticity all matter alongside the four ERIE questions.',
+    reflection: 'Which ERIE category would create the most momentum if acted on first — and does your Change Curve stage above agree with that choice?',
+    step: val('next') || val('innovate') || val('reduce') || val('expand') || val('eliminate')
+  })));
+</script>
+<script>
+(function(){
+  var trend=[5.9,6.2,6.5,6.7,6.9,7.1];
+  var min=4,max=10,w=320,h=100,pad=10;
+  var step=(w-pad*2)/(trend.length-1);
+  var gridY=[5,7,9].map(function(v){return h-pad-((v-min)/(max-min))*(h-pad*2);});
+  var gridLines=gridY.map(function(y){return '<line x1="'+pad+'" y1="'+y.toFixed(1)+'" x2="'+(w-pad)+'" y2="'+y.toFixed(1)+'" stroke="#dbe4ea" stroke-width="1"/>';}).join('');
+  var pts=trend.map(function(v,i){var x=pad+i*step,y=h-pad-((v-min)/(max-min))*(h-pad*2);return x.toFixed(1)+','+y.toFixed(1);}).join(' ');
+  var color = trend[trend.length-1] >= trend[0] ? '#2f7d59' : '#9b2c2c';
+  var dots=trend.map(function(v,i){var x=pad+i*step,y=h-pad-((v-min)/(max-min))*(h-pad*2);return '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="4" fill="'+color+'" stroke="#fff" stroke-width="2"/>';}).join('');
+  document.getElementById('p2Spark').innerHTML = gridLines + '<polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' + dots;
+  document.getElementById('p2Caption').textContent = trend[0].toFixed(1)+' → '+trend[trend.length-1].toFixed(1)+' across the last 6 check-in cycles.';
+})();
+</script>
+</body>
+</html>
